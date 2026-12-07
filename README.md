@@ -1,27 +1,27 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3b82f6&center=true&vCenter=true&width=580&lines=Ismael+Manzano+Le%C3%B3n;Junior+AI+Engineer+%C2%B7+Stormbringer;Me+adapto+al+stack+del+equipo)](https://ismaelmanzano.com)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3b82f6&center=true&vCenter=true&width=580&lines=Ismael+Manzano+Le%C3%B3n;AI+Engineer+%C2%B7+Stormbringer;I+adapt+to+the+team's+stack)](https://ismaelmanzano.com)
 
 [![ismaelmanzano.com](https://img.shields.io/badge/ismaelmanzano.com-3b82f6?style=flat-square)](https://ismaelmanzano.com)
 [![DevConsole](https://img.shields.io/badge/DevConsole-222222?style=flat-square&logo=gnubash&logoColor=white)](https://console.ismaelmanzano.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismael-manzano-leon/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ismaelmanzanoleon@gmail.com)
 
-Trabajo como Junior AI Engineer en Stormbringer, en el desarrollo y las pruebas de un motor de analítica soberana para defensa y administración pública, con Python, agentes de IA y Docker. Antes hice aplicaciones web con Laravel, React y TypeScript, y también he trabajado con Java y Flutter.
+I'm an AI Engineer at Stormbringer, where I build and test a sovereign AI analytics engine for defence and the public sector, with Python, AI agents and Docker. Before that I built web applications with Laravel, React and TypeScript, and I've also worked with Java and Flutter.
 
-Antes de modificar un sistema, me aseguro de entender cómo funciona.
+Before changing a system, I make sure I understand how it works.
 
-### Proyectos
+### Projects
 
-| Proyecto | Qué es | Caso de estudio |
+| Project | What it is | Case study |
 |:---:|:---:|:---:|
-| **[leo-mcp](https://github.com/manzzaano/leo-code)** | Servidor MCP en Python que indica a Claude Code o Cursor dónde está cada función, quién la llama y qué se rompe al cambiarla. Verificado contra el AST de Python y el compilador de TypeScript. En beta. | [Leer](https://ismaelmanzano.com/sistemas/leo-mcp) |
-| **[DevConsole](https://github.com/manzzaano/DevConsole)** | Mi portfolio en forma de terminal, en Vue 3. En producción. | [Leer](https://ismaelmanzano.com/sistemas/devconsole) |
-| **[Kairos](https://github.com/manzzaano/Kairos)** | App Flutter que funciona sin conexión: Realm, sincronización con Supabase y Gemini desde una Edge Function. | [Leer](https://ismaelmanzano.com/sistemas/kairos) |
-| **[PokeCore](https://github.com/manzzaano/PokeCore)** | Pokédex de los 1025 Pokémon con carga instantánea, en React 19 y TanStack Query. En producción. | [Leer](https://ismaelmanzano.com/sistemas/pokecore) |
-| **[Regicide](https://github.com/manzzaano/Regicide)** | Juego de cartas de JavaFX a la web: Spring Boot resuelve cada jugada y WebSocket la sincroniza con Angular. | [Leer](https://ismaelmanzano.com/sistemas/regicide) |
+| **[leo-mcp](https://github.com/manzzaano/leo-code)** | Python MCP server that tells Claude Code or Cursor where each function lives, who calls it and what breaks if you change it. Verified against Python's AST and the TypeScript compiler. In beta. | [Read](https://ismaelmanzano.com/sistemas/leo-mcp) |
+| **[DevConsole](https://github.com/manzzaano/DevConsole)** | My portfolio as a terminal, built with Vue 3. Live. | [Read](https://ismaelmanzano.com/sistemas/devconsole) |
+| **[Kairos](https://github.com/manzzaano/Kairos)** | Offline-first Flutter app: Realm, sync with Supabase and Gemini through an Edge Function. | [Read](https://ismaelmanzano.com/sistemas/kairos) |
+| **[PokeCore](https://github.com/manzzaano/PokeCore)** | Pokédex of all 1,025 Pokémon with instant loading, built with React 19 and TanStack Query. Live. | [Read](https://ismaelmanzano.com/sistemas/pokecore) |
+| **[Regicide](https://github.com/manzzaano/Regicide)** | Card game moved from JavaFX to the web: Spring Boot resolves every move and WebSocket syncs it with Angular. | [Read](https://ismaelmanzano.com/sistemas/regicide) |
 
-En mis prácticas en Entreredes desarrollé y llevé a producción un SaaS con Laravel, Filament y Gemini; el código es de la empresa, así que lo cuento sin código en [su caso de estudio](https://ismaelmanzano.com/sistemas/autolanding).
+During my internship at Entreredes I built a SaaS with Laravel, Filament and Gemini and took it to production; the code belongs to the company, so I tell the story without it in [its case study](https://ismaelmanzano.com/sistemas/autolanding).
 
 ### Stack
 
